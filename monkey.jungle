@@ -1,0 +1,8 @@
+project.manifest = manifest.xml
+
+base.resourcePath = resources
+base.sourcePath = source
+
+# Explicitly define the device
+fr165.resourcePath = $(base.resourcePath)
+fr165.sourcePath = $(base.sourcePath)

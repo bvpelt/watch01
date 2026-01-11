@@ -1,0 +1,5 @@
+<resources>
+    <settings>
+        <setting filename="settings/settings.xml"/>
+    </settings>
+</resources>

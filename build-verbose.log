@@ -1,0 +1,3 @@
+WARNING: /home/bvpelt/Develop/mytest/Watch01/manifest.xml: No supported languages are defined. Language-specific resources will be ignored unless language support is added to the manifest file.
+WARNING: fr165: The launcher icon (24x24) isn't compatible with the specified launcher icon size of the device 'fr165' (54x54). The image will be scaled to the target size.
+BUILD SUCCESSFUL
