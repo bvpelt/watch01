@@ -1,8 +1,6 @@
 DEVICE ?= fr165
 KEY = ~/.Garmin/developer_key
 APP_NAME = Watch01
-# BINDIR = ~/.Garmin/ConnectIQ/Sdks/connectiq-sdk-lin-8.4.0-2025-12-03-5122605dc/bin
-
 
 .PHONY: clean build run fresh kill-simulator
 
@@ -29,6 +27,7 @@ run: build
 
 clean-storage: clean
 	@echo "Cleaning simulator storage..."
+	rm -rf /tmp/com.garmin.connectiq/* 
 	rm -rf ~/.Garmin/ConnectIQ/Devices/$(DEVICE)/APPS/*
 
 fresh: clean clean-storage build run
